@@ -2,9 +2,15 @@
 
 出门时 Codex 还在跑测试，结果卡在一条需要确认的命令上。打开 Shellmate，接回电脑上那段对话，看清命令再决定是否放行。测试跑完，还可以让 Claude Code 在同一个群里验收改动。
 
-**[下载安卓版](https://github.com/leeg785106-ctrl/shellmate-releases/releases/latest)** · [查看版本记录](https://github.com/leeg785106-ctrl/shellmate-releases/releases) · [直接下载站](https://astratrade.ai/shellmate/)
+**[下载最新安卓版](https://astratrade.ai/shellmate/)** · [GitHub 系列版](https://github.com/leeg785106-ctrl/shellmate-releases/releases/latest) · [系列版记录](https://github.com/leeg785106-ctrl/shellmate-releases/releases)
 
 Android 8.0 及以上 · 自备可通过 SSH 访问的 Linux 主机 · 支持 Claude Code、Codex、agy 和 Shell
+
+## 打开手机，先看哪些任务在等你
+
+首页点「待处理」查看等待确认、提问或执行出错的对话。群聊会标明正在等你的成员，点进原对话或群聊即可核对请求。「运行中」和「已完成」分别列出还在执行和已有结果的任务。首页先显示本机摘要，停留时按主机批量核对 tmux 窗口，支持手动刷新。
+
+在已有 tmux 对话点「⋮ → 切换终端视图」，可以直接看最近 45 行终端画面。用方向键选择菜单项，按 Enter 确认。输入文字点「写入」后单独按 Enter 回车。手动操作时暂停该窗口的 Shellmate 自动审批，点「返回对话」即可继续聊天。
 
 ## 让几个 AI 在同一个群里分工
 
@@ -33,12 +39,12 @@ Android 8.0 及以上 · 自备可通过 SSH 访问的 Linux 主机 · 支持 Cl
 
 ## 第一次使用
 
-1. 打开[最新版本](https://github.com/leeg785106-ctrl/shellmate-releases/releases/latest)，在 **Assets** 中下载以 `.apk` 结尾的文件。首次安装时按 Android 系统提示操作。
+1. 前往[正式下载页](https://astratrade.ai/shellmate/)获取最新安装包，也可以在 GitHub Releases 的 **Assets** 中下载系列版 APK。首次安装时按 Android 系统提示操作。
 2. 在主机上安装并登录需要的命令行工具，确保 SSH 登录后能直接运行。接续终端会话需要 tmux，群聊和 Token 统计还需要 Python 3。
 3. 在 Shellmate 添加服务器，填写主机、用户名和密码或私钥，核对主机指纹后连接。选择工作目录新建会话，或接入已有对话。
 
 **连接和隐私**　手机通过 SSH 连接你指定的主机。个人电脑需要事先配置好手机能访问的 SSH 环境。当前版本不含扫码组网，也未提供 iPhone 客户端。AI 请求由主机上的工具处理，群内互评和交接会把相关内容传给参与的模型。请只向有权访问项目的成员分享内容。
 
-**升级和校验**　已有用户在「设置 → 检查新版本」升级，也可以下载新版 APK 覆盖安装。把 APK 与同一版本的 `SHA256SUMS.txt` 放在同一个目录，在 Linux 上运行 `sha256sum -c SHA256SUMS.txt` 即可校验。
+**升级和校验**　GitHub 仅在版本系列升级时发布，日常补丁通过正式下载页和应用内更新提供。已有用户在「设置 → 检查新版本」升级，也可以下载新版 APK 覆盖安装。把 APK 与同一版本的 `SHA256SUMS.txt` 放在同一个目录，在 Linux 上运行 `sha256sum -c SHA256SUMS.txt` 即可校验。
 
 本仓库仅用于发布安装包和说明。GitHub 自动生成的 Source code 压缩包只包含公开文档，应用源码未公开。
